@@ -1,0 +1,41 @@
+.cart-container {
+  padding: 30px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.cart-item button {
+  background-color: #ff8080;
+  border: none;
+  padding: 5px 10px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.place-order-btn {
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: linear-gradient(135deg, #ff5fa2, #ff9a9e);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(255, 95, 162, 0.4);
+  transition: all 0.3s ease;
+}
+
+.place-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255, 95, 162, 0.6);
+}
+
+.place-order-btn:active {
+  transform: scale(0.96);
+}
